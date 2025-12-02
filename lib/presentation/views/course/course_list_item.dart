@@ -1,5 +1,4 @@
 import 'package:my_course/exports/exports.dart';
-import 'package:my_course/presentation/widgets/show_delete_confirmation_dialog.dart';
 
 class CourseListItem extends StatelessWidget {
   final CourseData? data;
